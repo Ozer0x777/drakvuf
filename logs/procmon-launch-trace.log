@@ -1,0 +1,96 @@
+procmon Time=1795110899.038791,PID=1,PPID=0,TID=15190,ProcessName="launchd",Method=posix_spawn,ImagePathName="/usr/libexec/xpcproxy",CommandLine="xpcproxy com.apple.distnoted.xpc.agent",NewPid=1036,ReplacesCaller=0,Error=0
+procmon Time=1795110899.084457,PID=1036,PPID=1,TID=15292,ProcessName="xpcproxy",Method=exit_with_reason,ExitPid=1036,ExitStatus=78,Signal=0
+procmon Time=1795110902.880849,PID=125,PPID=1,TID=13945,ProcessName="diskarbitrationd",Method=fork,NewPid=1037,Error=0
+procmon Time=1795110902.885772,PID=1037,PPID=125,TID=15332,ProcessName="diskarbitrationd",Method=posix_spawn,ImagePathName="/System/Library/Filesystems/udf.fs/Contents/Resources/./udf.util",CommandLine="/System/Library/Filesystems/udf.fs/Contents/Resources/./udf.util -p   ",NewPid=1037,ReplacesCaller=1,Error=0
+procmon Time=1795110902.959023,PID=1037,PPID=125,TID=15333,ProcessName="udf.util",Method=exit_with_reason,ExitPid=1037,ExitStatus=254,Signal=0
+procmon Time=1795110902.963744,PID=125,PPID=1,TID=13945,ProcessName="diskarbitrationd",Method=fork,NewPid=1038,Error=0
+procmon Time=1795110902.966912,PID=1038,PPID=125,TID=15334,ProcessName="diskarbitrationd",Method=posix_spawn,ImagePathName="/System/Library/Filesystems/apfs.fs/Contents/Resources/./apfs.util",CommandLine="/System/Library/Filesystems/apfs.fs/Contents/Resources/./apfs.util    ",NewPid=1038,ReplacesCaller=1,Error=0
+procmon Time=1795110902.975034,PID=1038,PPID=125,TID=15335,ProcessName="apfs.util",Method=exit_with_reason,ExitPid=1038,ExitStatus=254,Signal=0
+procmon Time=1795110902.979970,PID=125,PPID=1,TID=13945,ProcessName="diskarbitrationd",Method=fork,NewPid=1039,Error=0
+procmon Time=1795110902.983376,PID=1039,PPID=125,TID=15336,ProcessName="diskarbitrationd",Method=posix_spawn,ImagePathName="(null)",CommandLine="    ",NewPid=1039,ReplacesCaller=1,Error=0
+procmon Time=1795110902.998096,PID=1039,PPID=125,TID=15337,ProcessName="hfs.util",Method=exit_with_reason,ExitPid=1039,ExitStatus=254,Signal=0
+procmon Time=1795110903.001502,PID=125,PPID=1,TID=13945,ProcessName="diskarbitrationd",Method=fork,NewPid=1040,Error=0
+procmon Time=1795110903.004697,PID=1040,PPID=125,TID=15338,ProcessName="diskarbitrationd",Method=posix_spawn,ImagePathName="/System/Library/Filesystems/cd9660.fs/Contents/Resources/./cd9660.util",CommandLine="/System/Library/Filesystems/cd9660.fs/Contents/Resources/./cd9660.util -p  removable ",NewPid=1040,ReplacesCaller=1,Error=0
+procmon Time=1795110903.021798,PID=1040,PPID=125,TID=15339,ProcessName="cd9660.util",Method=exit_with_reason,ExitPid=1040,ExitStatus=254,Signal=0
+procmon Time=1795110903.173446,PID=1,PPID=0,TID=15190,ProcessName="launchd",Method=posix_spawn,ImagePathName="/usr/libexec/xpcproxy",CommandLine="xpcproxy com.apple.fskit.msdos.FB14A64A-FF15-4E00-A413-9161F2C56696 861",NewPid=1041,ReplacesCaller=0,Error=0
+procmon Time=1795110903.190298,PID=1041,PPID=1,TID=15348,ProcessName="xpcproxy",Method=posix_spawn,ImagePathName="/System/Library/ExtensionKit/Extensions/com.apple.fskit.msdos.appex/Contents/MacOS/com.apple.fskit.msdos",CommandLine="/System/Library/ExtensionKit/Extensions/com.apple.fskit.msdos.appex/Contents/MacOS/com.apple.fskit.msdos -LaunchArguments eyJ0eXBlIjoxLCJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5mc2tpdC5tc2RvcyIsImVuaGFuY2VkU2VjdXJpdHkiOmZhbHNlfQ==",NewPid=1041,ReplacesCaller=1,Error=0
+procmon Time=1795110903.362431,PID=1041,PPID=1,TID=15349,ProcessName="com.apple.fskit.msdos",Method=exit_with_reason,ExitPid=1041,ExitStatus=0,Signal=9
+procmon Time=1795110903.398993,PID=1,PPID=0,TID=15289,ProcessName="launchd",Method=posix_spawn,ImagePathName="/usr/libexec/xpcproxy",CommandLine="xpcproxy com.apple.fskit.msdos.CFC0BE21-9058-4917-8376-111F716A03C3 861",NewPid=1042,ReplacesCaller=0,Error=0
+procmon Time=1795110903.414448,PID=1042,PPID=1,TID=15373,ProcessName="xpcproxy",Method=posix_spawn,ImagePathName="/System/Library/ExtensionKit/Extensions/com.apple.fskit.msdos.appex/Contents/MacOS/com.apple.fskit.msdos",CommandLine="/System/Library/ExtensionKit/Extensions/com.apple.fskit.msdos.appex/Contents/MacOS/com.apple.fskit.msdos -LaunchArguments eyJ0eXBlIjoxLCJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5mc2tpdC5tc2RvcyIsImVuaGFuY2VkU2VjdXJpdHkiOmZhbHNlfQ==",NewPid=1042,ReplacesCaller=1,Error=0
+procmon Time=1795110903.976747,PID=1,PPID=0,TID=15255,ProcessName="launchd",Method=posix_spawn,ImagePathName="/usr/libexec/xpcproxy",CommandLine="xpcproxy local.drakrun",NewPid=1043,ReplacesCaller=0,Error=0
+procmon Time=1795110903.999321,PID=1043,PPID=1,TID=15385,ProcessName="xpcproxy",Method=posix_spawn,ImagePathName="/bin/sh",CommandLine="/bin/sh -c [ -e /Volumes/DRAKRUN/run.command ] && exec /usr/bin/open -a Terminal /Volumes/DRAKRUN/run.command",NewPid=1043,ReplacesCaller=1,Error=0
+procmon Time=1795110904.010947,PID=1043,PPID=1,TID=15393,ProcessName="sh",Method=__mac_execve,ImagePathName="/bin/bash",CommandLine="/bin/sh -c [ -e /Volumes/DRAKRUN/run.command ] && exec /usr/bin/open -a Terminal /Volumes/DRAKRUN/run.command",NewPid=1043,ReplacesCaller=1,Error=0
+procmon Time=1795110904.061763,PID=1043,PPID=1,TID=15396,ProcessName="bash",Method=__mac_execve,ImagePathName="/usr/bin/open",CommandLine="/usr/bin/open -a Terminal /Volumes/DRAKRUN/run.command",NewPid=1043,ReplacesCaller=1,Error=0
+procmon Time=1795110904.216434,PID=1,PPID=0,TID=15289,ProcessName="launchd",Method=posix_spawn,ImagePathName="/usr/libexec/xpcproxy",CommandLine="xpcproxy application.com.apple.Terminal.1152921500311914148.1152921500311914153",NewPid=1044,ReplacesCaller=0,Error=0
+procmon Time=1795110904.263559,PID=1044,PPID=1,TID=15426,ProcessName="xpcproxy",Method=posix_spawn,ImagePathName="/System/Applications/Utilities/Terminal.app/Contents/MacOS/Terminal",CommandLine="/System/Applications/Utilities/Terminal.app/Contents/MacOS/Terminal",NewPid=1044,ReplacesCaller=1,Error=0
+procmon Time=1795110904.309065,PID=1043,PPID=1,TID=15400,ProcessName="open",Method=exit_with_reason,ExitPid=1043,ExitStatus=0,Signal=0
+procmon Time=1795110904.346409,PID=1,PPID=0,TID=15190,ProcessName="launchd",Method=posix_spawn,ImagePathName="/usr/libexec/xpcproxy",CommandLine="xpcproxy com.apple.mdworker.shared.08000000-0400-0000-0000-000000000000",NewPid=1045,ReplacesCaller=0,Error=0
+procmon Time=1795110904.367530,PID=1045,PPID=1,TID=15459,ProcessName="xpcproxy",Method=posix_spawn,ImagePathName="/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared",CommandLine="/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared -s mdworker -c MDSImporterWorker -m com.apple.mdworker.shared",NewPid=1045,ReplacesCaller=1,Error=0
+procmon Time=1795110908.096105,PID=1044,PPID=1,TID=15428,ProcessName="Terminal",Method=fork,NewPid=1046,Error=0
+procmon Time=1795110908.103881,PID=1046,PPID=1044,TID=15520,ProcessName="Terminal",Method=__mac_execve,ImagePathName="(null)",CommandLine="  user",NewPid=1046,ReplacesCaller=1,Error=0
+procmon Time=1795110908.175468,PID=1046,PPID=1044,TID=15521,ProcessName="login",Method=fork,NewPid=1047,Error=0
+procmon Time=1795110908.182420,PID=1047,PPID=1046,TID=15529,ProcessName="login",Method=__mac_execve,ImagePathName="/bin/zsh",CommandLine="-zsh",NewPid=1047,ReplacesCaller=1,Error=0
+procmon Time=1795110908.201036,PID=1047,PPID=1046,TID=15531,ProcessName="zsh",Method=fork,NewPid=1048,Error=0
+procmon Time=1795110908.204473,PID=1048,PPID=1047,TID=15532,ProcessName="zsh",Method=__mac_execve,ImagePathName="/usr/libexec/path_helper",CommandLine="/usr/libexec/path_helper -s",NewPid=1048,ReplacesCaller=1,Error=0
+procmon Time=1795110908.210842,PID=1048,PPID=1047,TID=15533,ProcessName="path_helper",Method=exit_with_reason,ExitPid=1048,ExitStatus=0,Signal=0
+procmon Time=1795110908.212816,PID=1047,PPID=1046,TID=15531,ProcessName="zsh",Method=fork,NewPid=1049,Error=0
+procmon Time=1795110908.223235,PID=1049,PPID=1047,TID=15534,ProcessName="zsh",Method=__mac_execve,ImagePathName="/usr/bin/locale",CommandLine="locale LC_CTYPE",NewPid=1049,ReplacesCaller=1,Error=0
+procmon Time=1795110908.229559,PID=1049,PPID=1047,TID=15535,ProcessName="locale",Method=exit_with_reason,ExitPid=1049,ExitStatus=0,Signal=0
+procmon Time=1795110908.251947,PID=1047,PPID=1046,TID=15531,ProcessName="zsh",Method=fork,NewPid=1050,Error=0
+procmon Time=1795110908.255756,PID=1050,PPID=1047,TID=15540,ProcessName="zsh",Method=__mac_execve,ImagePathName="/bin/mkdir",CommandLine="mkdir -m 700 -p /Users/user/.zsh_sessions",NewPid=1050,ReplacesCaller=1,Error=0
+procmon Time=1795110908.261296,PID=1050,PPID=1047,TID=15541,ProcessName="mkdir",Method=exit_with_reason,ExitPid=1050,ExitStatus=0,Signal=0
+procmon Time=1795110908.267712,PID=1047,PPID=1046,TID=15531,ProcessName="zsh",Method=fork,NewPid=1051,Error=0
+procmon Time=1795110908.271502,PID=1051,PPID=1047,TID=15543,ProcessName="zsh",Method=__mac_execve,ImagePathName="/usr/bin/touch",CommandLine="/usr/bin/touch /Users/user/.zsh_sessions/B5FC7277-6BCC-4F43-B388-9C782826C8FC.historynew",NewPid=1051,ReplacesCaller=1,Error=0
+procmon Time=1795110908.277195,PID=1051,PPID=1047,TID=15544,ProcessName="touch",Method=exit_with_reason,ExitPid=1051,ExitStatus=0,Signal=0
+procmon Time=1795110908.700341,PID=1047,PPID=1046,TID=15531,ProcessName="zsh",Method=fork,NewPid=1052,Error=0
+procmon Time=1795110908.710881,PID=1052,PPID=1047,TID=15545,ProcessName="zsh",Method=__mac_execve,ImagePathName="/Volumes/DRAKRUN/run.command",CommandLine="/Volumes/DRAKRUN/run.command",NewPid=1052,ReplacesCaller=1,Error=0
+procmon Time=1795110909.087799,PID=1,PPID=0,TID=15255,ProcessName="launchd",Method=posix_spawn,ImagePathName="/usr/libexec/xpcproxy",CommandLine="xpcproxy com.apple.distnoted.xpc.agent",NewPid=1053,ReplacesCaller=0,Error=0
+procmon Time=1795110909.099985,PID=1053,PPID=1,TID=15554,ProcessName="xpcproxy",Method=exit_with_reason,ExitPid=1053,ExitStatus=78,Signal=0
+procmon Time=1795110909.259236,PID=1052,PPID=1047,TID=15546,ProcessName="sh",Method=__mac_execve,ImagePathName="/bin/bash",CommandLine="/bin/sh /Volumes/DRAKRUN/run.command",NewPid=1052,ReplacesCaller=1,Error=0
+procmon Time=1795110909.270979,PID=1052,PPID=1047,TID=15558,ProcessName="bash",Method=fork,NewPid=1054,Error=0
+procmon Time=1795110909.273242,PID=1054,PPID=1052,TID=15559,ProcessName="bash",Method=__mac_execve,ImagePathName="/usr/bin/id",CommandLine="/usr/bin/id",NewPid=1054,ReplacesCaller=1,Error=0
+procmon Time=1795110909.292083,PID=1054,PPID=1052,TID=15560,ProcessName="id",Method=exit_with_reason,ExitPid=1054,ExitStatus=0,Signal=0
+procmon Time=1795110909.293464,PID=1052,PPID=1047,TID=15558,ProcessName="bash",Method=fork,NewPid=1055,Error=0
+procmon Time=1795110909.295782,PID=1055,PPID=1052,TID=15562,ProcessName="bash",Method=__mac_execve,ImagePathName="/usr/bin/touch",CommandLine="/usr/bin/touch /tmp/drakrun-demo",NewPid=1055,ReplacesCaller=1,Error=0
+procmon Time=1795110909.305506,PID=1055,PPID=1052,TID=15563,ProcessName="touch",Method=exit_with_reason,ExitPid=1055,ExitStatus=0,Signal=0
+procmon Time=1795110909.306610,PID=1052,PPID=1047,TID=15558,ProcessName="bash",Method=fork,NewPid=1056,Error=0
+procmon Time=1795110909.308986,PID=1056,PPID=1052,TID=15564,ProcessName="bash",Method=__mac_execve,ImagePathName="/bin/ls",CommandLine="/bin/ls -la /tmp/drakrun-demo",NewPid=1056,ReplacesCaller=1,Error=0
+procmon Time=1795110909.322705,PID=1056,PPID=1052,TID=15565,ProcessName="ls",Method=exit_with_reason,ExitPid=1056,ExitStatus=0,Signal=0
+procmon Time=1795110909.323837,PID=1052,PPID=1047,TID=15558,ProcessName="bash",Method=fork,NewPid=1057,Error=0
+procmon Time=1795110909.336920,PID=1057,PPID=1052,TID=15567,ProcessName="bash",Method=__mac_execve,ImagePathName="/usr/bin/uname",CommandLine="/usr/bin/uname -a",NewPid=1057,ReplacesCaller=1,Error=0
+procmon Time=1795110909.346936,PID=1057,PPID=1052,TID=15568,ProcessName="uname",Method=exit_with_reason,ExitPid=1057,ExitStatus=0,Signal=0
+procmon Time=1795110909.347428,PID=1052,PPID=1047,TID=15558,ProcessName="bash",Method=exit_with_reason,ExitPid=1052,ExitStatus=0,Signal=0
+procmon Time=1795110909.353270,PID=1047,PPID=1046,TID=15531,ProcessName="zsh",Method=fork,NewPid=1058,Error=0
+procmon Time=1795110909.355265,PID=1058,PPID=1047,TID=15569,ProcessName="zsh",Method=fork,NewPid=1059,Error=0
+procmon Time=1795110909.357408,PID=1059,PPID=1058,TID=15570,ProcessName="zsh",Method=__mac_execve,ImagePathName="/bin/date",CommandLine="/bin/date +%s",NewPid=1059,ReplacesCaller=1,Error=0
+procmon Time=1795110909.362865,PID=1059,PPID=1058,TID=15571,ProcessName="date",Method=exit_with_reason,ExitPid=1059,ExitStatus=0,Signal=0
+procmon Time=1795110909.364341,PID=1058,PPID=1047,TID=15569,ProcessName="zsh",Method=exit_with_reason,ExitPid=1058,ExitStatus=0,Signal=0
+procmon Time=1795110909.366786,PID=1047,PPID=1046,TID=15531,ProcessName="zsh",Method=fork,NewPid=1060,Error=0
+procmon Time=1795110909.369152,PID=1060,PPID=1047,TID=15572,ProcessName="zsh",Method=__mac_execve,ImagePathName="/usr/bin/touch",CommandLine="/usr/bin/touch /Users/user/.zsh_sessions/B5FC7277-6BCC-4F43-B388-9C782826C8FC.historynew",NewPid=1060,ReplacesCaller=1,Error=0
+procmon Time=1795110909.373011,PID=1060,PPID=1047,TID=15573,ProcessName="touch",Method=exit_with_reason,ExitPid=1060,ExitStatus=0,Signal=0
+procmon Time=1795110909.376021,PID=1047,PPID=1046,TID=15531,ProcessName="zsh",Method=fork,NewPid=1061,Error=0
+procmon Time=1795110909.385575,PID=1061,PPID=1047,TID=15574,ProcessName="zsh",Method=__mac_execve,ImagePathName="/bin/cp",CommandLine="/bin/cp /Users/user/.zsh_history /Users/user/.zsh_sessions/B5FC7277-6BCC-4F43-B388-9C782826C8FC.history",NewPid=1061,ReplacesCaller=1,Error=0
+procmon Time=1795110909.390874,PID=1061,PPID=1047,TID=15575,ProcessName="cp",Method=exit_with_reason,ExitPid=1061,ExitStatus=0,Signal=0
+procmon Time=1795110909.392182,PID=1047,PPID=1046,TID=15531,ProcessName="zsh",Method=fork,NewPid=1062,Error=0
+procmon Time=1795110909.394702,PID=1062,PPID=1047,TID=15576,ProcessName="zsh",Method=__mac_execve,ImagePathName="/bin/cat",CommandLine="/bin/cat /Users/user/.zsh_sessions/B5FC7277-6BCC-4F43-B388-9C782826C8FC.historynew",NewPid=1062,ReplacesCaller=1,Error=0
+procmon Time=1795110909.399750,PID=1062,PPID=1047,TID=15577,ProcessName="cat",Method=exit_with_reason,ExitPid=1062,ExitStatus=0,Signal=0
+procmon Time=1795110909.409625,PID=1047,PPID=1046,TID=15531,ProcessName="zsh",Method=fork,NewPid=1063,Error=0
+procmon Time=1795110909.413725,PID=1063,PPID=1047,TID=15578,ProcessName="zsh",Method=__mac_execve,ImagePathName="/bin/cat",CommandLine="/bin/cat /Users/user/.zsh_sessions/B5FC7277-6BCC-4F43-B388-9C782826C8FC.historynew",NewPid=1063,ReplacesCaller=1,Error=0
+procmon Time=1795110909.420568,PID=1063,PPID=1047,TID=15579,ProcessName="cat",Method=exit_with_reason,ExitPid=1063,ExitStatus=0,Signal=0
+procmon Time=1795110909.422250,PID=1047,PPID=1046,TID=15531,ProcessName="zsh",Method=fork,NewPid=1064,Error=0
+procmon Time=1795110909.425038,PID=1064,PPID=1047,TID=15580,ProcessName="zsh",Method=__mac_execve,ImagePathName="/bin/rm",CommandLine="/bin/rm /Users/user/.zsh_sessions/B5FC7277-6BCC-4F43-B388-9C782826C8FC.historynew",NewPid=1064,ReplacesCaller=1,Error=0
+procmon Time=1795110909.429945,PID=1064,PPID=1047,TID=15581,ProcessName="rm",Method=exit_with_reason,ExitPid=1064,ExitStatus=0,Signal=0
+procmon Time=1795110909.435209,PID=1047,PPID=1046,TID=15531,ProcessName="zsh",Method=fork,NewPid=1065,Error=0
+procmon Time=1795110909.437794,PID=1065,PPID=1047,TID=15582,ProcessName="zsh",Method=__mac_execve,ImagePathName="/usr/bin/find",CommandLine="/usr/bin/find /Users/user/.zsh_sessions/_expiration_check_timestamp -mtime -1d",NewPid=1065,ReplacesCaller=1,Error=0
+procmon Time=1795110909.442264,PID=1065,PPID=1047,TID=15583,ProcessName="find",Method=exit_with_reason,ExitPid=1065,ExitStatus=0,Signal=0
+procmon Time=1795110909.442979,PID=1047,PPID=1046,TID=15531,ProcessName="zsh",Method=exit_with_reason,ExitPid=1047,ExitStatus=0,Signal=0
+procmon Time=1795110909.445262,PID=1046,PPID=1044,TID=15521,ProcessName="login",Method=exit_with_reason,ExitPid=1046,ExitStatus=0,Signal=0
+procmon Time=1795110913.720868,PID=1,PPID=0,TID=15190,ProcessName="launchd",Method=posix_spawn,ImagePathName="/usr/libexec/xpcproxy",CommandLine="xpcproxy com.apple.WorkflowKit.BackgroundShortcutRunner.89866FE3-F994-428F-9F3A-DC3B8170D184 657",NewPid=1066,ReplacesCaller=0,Error=0
+procmon Time=1795110913.739787,PID=1066,PPID=1,TID=15599,ProcessName="xpcproxy",Method=posix_spawn,ImagePathName="/System/Library/PrivateFrameworks/WorkflowKit.framework/XPCServices/BackgroundShortcutRunner.xpc/Contents/MacOS/BackgroundShortcutRunner",CommandLine="/System/Library/PrivateFrameworks/WorkflowKit.framework/XPCServices/BackgroundShortcutRunner.xpc/Contents/MacOS/BackgroundShortcutRunner",NewPid=1066,ReplacesCaller=1,Error=0
+procmon Time=1795110913.947804,PID=1066,PPID=1,TID=15601,ProcessName="BackgroundShortcutRunner",Method=exit_with_reason,ExitPid=1066,ExitStatus=0,Signal=0
+procmon Time=1795110919.102791,PID=1,PPID=0,TID=15289,ProcessName="launchd",Method=posix_spawn,ImagePathName="/usr/libexec/xpcproxy",CommandLine="xpcproxy com.apple.distnoted.xpc.agent",NewPid=1067,ReplacesCaller=0,Error=0
+procmon Time=1795110919.114616,PID=1067,PPID=1,TID=15646,ProcessName="xpcproxy",Method=exit_with_reason,ExitPid=1067,ExitStatus=78,Signal=0
+procmon Time=1795110929.121291,PID=1,PPID=0,TID=15680,ProcessName="launchd",Method=posix_spawn,ImagePathName="/usr/libexec/xpcproxy",CommandLine="xpcproxy com.apple.distnoted.xpc.agent",NewPid=1068,ReplacesCaller=0,Error=0
+procmon Time=1795110929.133144,PID=1068,PPID=1,TID=15684,ProcessName="xpcproxy",Method=exit_with_reason,ExitPid=1068,ExitStatus=78,Signal=0
+procmon Time=1795110939.135920,PID=1,PPID=0,TID=15647,ProcessName="launchd",Method=posix_spawn,ImagePathName="/usr/libexec/xpcproxy",CommandLine="xpcproxy com.apple.distnoted.xpc.agent",NewPid=1069,ReplacesCaller=0,Error=0
+procmon Time=1795110939.147117,PID=1069,PPID=1,TID=15722,ProcessName="xpcproxy",Method=exit_with_reason,ExitPid=1069,ExitStatus=78,Signal=0

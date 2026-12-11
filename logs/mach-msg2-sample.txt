@@ -1,0 +1,5 @@
+syscall Time=1795110124.683609,PID=122,PPID=1,TID=10212,ProcessName="mds",Method=_kernelrpc_mach_vm_allocate_trap,Module="xnu",vCPU=0,CR3=0x1B3B2903C,Syscall=10,NArgs=4,Type="mach",target=0x203,addr=0x7000045D4418,size=0x2000,flags=0xF1000001
+sysret Time=1795110124.683937,PID=122,PPID=1,TID=10212,ProcessName="mds",Method=_kernelrpc_mach_vm_allocate_trap,Module="xnu",vCPU=0,CR3=0x1B3B2903C,Syscall=10,Ret=0x0
+syscall Time=1795110115.390581,PID=1,PPID=0,TID=9829,ProcessName="launchd",Method=semaphore_signal_trap,Module="xnu",vCPU=3,CR3=0x1F64A2001,Syscall=33,NArgs=1,Type="mach",signal_name=0xC061B
+syscall Time=1795110115.390906,PID=435,PPID=1,TID=3216,ProcessName="universalaccessd",Method=mk_timer_arm_trap,Module="xnu",vCPU=2,CR3=0x1CFCA70BA,Syscall=93,NArgs=2,Type="mach",name=0x8203,expire_time=0x7C70600A90
+sysret Time=1795110124.626966,PID=241,PPID=1,TID=1229,ProcessName="mDNSResponderHelper",Method=mach_msg2_trap,Module="xnu",vCPU=0,CR3=0x1B7AB1043,Syscall=47,Ret=0x0

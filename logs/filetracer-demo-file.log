@@ -1,0 +1,13 @@
+filetracer Time=1797015146.334283,PID=1152,PPID=1141,TID=17394,ProcessName="/usr/bin/touch",Method=vn_create,FileName="/private/tmp/drakvuf-demo",Type=VREG,Mode=644
+filetracer Time=1797015146.334645,PID=1152,PPID=1141,TID=17394,ProcessName="/usr/bin/touch",Method=vn_open_auth,FileName="/private/tmp/drakvuf-demo",Flag=FWRITE|O_CREAT
+filetracer Time=1797015146.335199,PID=1152,PPID=1141,TID=17394,ProcessName="/usr/bin/touch",Method=vn_close,FileName="/private/tmp/drakvuf-demo"
+filetracer Time=1797015146.338835,PID=1141,PPID=1136,TID=17355,ProcessName="/bin/bash",Method=vn_open_auth,FileName="/private/tmp/drakvuf-demo",Flag=FWRITE|O_CREAT|O_TRUNC
+filetracer Time=1797015146.339107,PID=1141,PPID=1136,TID=17355,ProcessName="/bin/bash",Method=vnode_setattr,FileName="/private/tmp/drakvuf-demo",Size=0
+filetracer Time=1797015146.339386,PID=1141,PPID=1136,TID=17355,ProcessName="/bin/bash",Method=VNOP_WRITE,FileName="/private/tmp/drakvuf-demo",Offset=0,Bytes=7
+filetracer Time=1797015146.339605,PID=1141,PPID=1136,TID=17355,ProcessName="/bin/bash",Method=vn_close,FileName="/private/tmp/drakvuf-demo"
+filetracer Time=1797015146.382693,PID=1153,PPID=1141,TID=17396,ProcessName="/bin/cat",Method=vn_open_auth,FileName="/private/tmp/drakvuf-demo",Flag=FREAD
+filetracer Time=1797015146.383043,PID=1153,PPID=1141,TID=17396,ProcessName="/bin/cat",Method=vn_read,FileName="/private/tmp/drakvuf-demo",Offset=0,Bytes=131072
+filetracer Time=1797015146.383433,PID=1153,PPID=1141,TID=17396,ProcessName="/bin/cat",Method=vn_read,FileName="/private/tmp/drakvuf-demo",Offset=7,Bytes=131072
+filetracer Time=1797015146.383553,PID=1153,PPID=1141,TID=17396,ProcessName="/bin/cat",Method=vn_close,FileName="/private/tmp/drakvuf-demo"
+filetracer Time=1797015146.453245,PID=1154,PPID=1141,TID=17398,ProcessName="/bin/mv",Method=vn_rename,FileName="/private/tmp/drakvuf-demo",NewFileName="/private/tmp/drakvuf-demo.renamed"
+filetracer Time=1797015146.501672,PID=1155,PPID=1141,TID=17400,ProcessName="/bin/rm",Method=VNOP_REMOVE,FileName="/private/tmp/drakvuf-demo.renamed"
